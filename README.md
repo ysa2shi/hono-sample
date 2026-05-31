@@ -21,3 +21,6 @@ Pass the `CloudflareBindings` as generics when instantiating `Hono`:
 // src/index.ts
 const app = new Hono<{ Bindings: CloudflareBindings }>()
 ```
+
+## Cloudflare workersで使う場合
+<https://hono-ja.pages.dev/docs/getting-started/cloudflare-workers>
